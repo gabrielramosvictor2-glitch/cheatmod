@@ -22,7 +22,7 @@ jobs:
           cd cheatmod
           gradle wrapper --gradle-version 8.8
           chmod +x gradlew
-          ./gradlew build
+          ./gradlew build --stacktrace
 
       - name: Salvar JAR
         uses: actions/upload-artifact@v4
